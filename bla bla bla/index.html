@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Pedido - PixelGear</title>
+</head>
+<body>
+
+    <h1>Solicitação de Orçamento</h1>
+
+    <!-- O <form> envolve todos os campos e grupos -->
+    <form action="" method="post">
+        
+        <!-- Grupo 1: Dados Pessoais -->
+        <fieldset>
+            <legend>Dados do Cliente</legend>
+            
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" required>
+            <br><br>
+            
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone">
+        </fieldset>
+
+        <br>
+
+        <!-- Grupo 2: Configuração do Hardware -->
+        <fieldset>
+            <legend>Configuração de Hardware</legend>
+
+            <label for="gpu">Escolha sua placa de vídeo:</label><br>
+            <select name="gpu" id="gpu" required>
+                <option value="">Selecione uma opção</option>
+                <option value="rtx3080">RTX 3080</option>
+                <option value="rtx3090">RTX 3090</option>
+                <option value="rx6800xt">RX 6800 XT</option>
+            </select>
+
+            <br><br>
+
+            <p><strong>Objetivo da máquina:</strong></p>
+            <!-- Mesmos 'name' para permitir selecionar apenas um -->
+            <input type="radio" id="jogos" name="objetivo" value="jogos" checked>
+            <label for="jogos">Jogos</label>
+            
+            <input type="radio" id="trabalho" name="objetivo" value="trabalho">
+            <label for="trabalho">Trabalho</label>
+
+            <input type="radio" id="estudos" name="objetivo" value="estudos">
+            <label for="estudos">Estudos</label>
+        </fieldset>
+
+        <br>
+
+        <!-- Botão de envio dentro do formulário -->
+        <input type="submit" value="Enviar Pedido">
+
+    </form>
+
+</body>
+</html>
