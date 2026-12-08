@@ -1,0 +1,314 @@
+/* ==========================================================================
+   1. CONFIGURAÇÕES GERAIS E RESET BÁSICO
+   Escolha de fonte limpa (sans-serif) para facilitar a leitura e fundo azul
+   bem claro para transmitir leveza e tranquilidade.
+   ========================================================================== */
+* {
+    box-sizing: border-box; /* Garante que paddings e bordas não estorem a largura dos elementos */
+}
+
+body.pagina-catalogo {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografia moderna e legível */
+    background-color: #F0F7FF; /* Azul gelo bem suave para leveza visual */
+    color: #0F172A; /* Preto azulado profundo (menos cansativo que o preto puro #000) */
+    line-height: 1.6; /* Espaçamento entre linhas para leitura confortável */
+}
+
+/* ==========================================================================
+   2. CABEÇALHO E RODAPÉ
+   Uso de azul marinho e preto para transmitir confiança e profissionalismo.
+   ========================================================================== */
+#cabecalho-principal {
+    background: linear-gradient(135deg, #090D16 0%, #1E3A8A 100%); /* Degradê entre preto e azul royal */
+    color: #FFFFFF;
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 4px solid #38BDF8; /* Detalhe em azul celeste para lembrar natureza/ar livre */
+}
+
+#cabecalho-principal h1 {
+    margin: 0 0 10px 0;
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+}
+
+#cabecalho-principal p {
+    margin: 0;
+    color: #BAE6FD; /* Azul claro para contraste suave */
+    font-size: 1.05rem;
+}
+
+#cabecalho-principal hr {
+    display: none; /* Oculta a linha antiga do HTML, já substituída pela borda inferior */
+}
+
+#rodape-principal {
+    background-color: #090D16; /* Preto profundo para fechar a página com sobriedade */
+    color: #CBD5E1;
+    text-align: center;
+    padding: 25px 15px;
+    margin-top: 50px;
+}
+
+#rodape-principal hr {
+    display: none;
+}
+
+/* ==========================================================================
+   3. CONTEÚDO PRINCIPAL E ESPAÇAMENTO ENTRE SEÇÕES
+   Uso de max-width e margens amplas para organização harmoniosa.
+   ========================================================================== */
+#conteudo-principal {
+    max-width: 1100px; /* Limita a largura em telas muito grandes para manter a leitura agradável */
+    margin: 30px auto; /* Centraliza o bloco principal na tela */
+    padding: 0 20px; /* Respiro lateral em telas menores */
+}
+
+section {
+    background-color: #FFFFFF; /* Fundo branco nos cartões de seção para destacar os dados */
+    padding: 30px;
+    margin-bottom: 35px; /* Espaçamento generoso entre uma seção e outra */
+    border-radius: 10px; /* Cantos levemente arredondados para suavizar o visual */
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06); /* Sombra sutil para dar profundidade */
+    border-top: 4px solid #0284C7; /* Faixa azul no topo de cada seção */
+}
+
+h2 {
+    color: #1E3A8A; /* Azul escuro para títulos principais de seção */
+    border-bottom: 2px solid #E0F2FE;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+h3 {
+    color: #0369A1; /* Azul intermediário para subtítulos */
+    margin-top: 25px;
+}
+
+/* ==========================================================================
+   4. ESTILIZAÇÃO DAS LISTAS (SEÇÃO 1)
+   ========================================================================== */
+.lista-categorias, .lista-ranking {
+    padding-left: 25px;
+}
+
+.lista-categorias > li, .lista-ranking > li {
+    margin-bottom: 10px;
+}
+
+.sublista-categorias {
+    margin-top: 6px;
+    color: #334155;
+}
+
+.glossario-tecnico dt {
+    color: #0369A1;
+    margin-top: 15px;
+    font-size: 1.05rem;
+}
+
+.glossario-tecnico dd {
+    margin-left: 20px;
+    padding-left: 12px;
+    border-left: 3px solid #7DD3FC; /* Linha lateral azul clara para destacar a definição */
+    color: #334155;
+}
+
+/* ==========================================================================
+   5. TABELAS DE PRODUTOS E SUPRIMENTOS (SEÇÕES 2 E 3)
+   ========================================================================== */
+table {
+    width: 100%;
+    border-collapse: collapse; /* Une as bordas deixando a tabela limpa e moderna */
+    margin-top: 15px;
+    background-color: #FFFFFF;
+}
+
+caption {
+    margin-bottom: 12px;
+    color: #0F172A;
+    font-size: 1rem;
+}
+
+th, td {
+    padding: 12px 15px; /* Espaçamento interno confortável nas células */
+    border: 1px solid #CBD5E1;
+}
+
+/* Cabeçalhos das tabelas principais em azul escuro e preto */
+.tabela-produtos thead tr {
+    background-color: #0F172A;
+    color: #FFFFFF;
+}
+
+.tabela-suprimentos-pai thead tr {
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+}
+
+/* Cabeçalho da tabela interna (encadeada) em tom de azul médio */
+.tabela-fornecedores-filha thead tr {
+    background-color: #0284C7;
+    color: #FFFFFF;
+}
+
+.celula-categoria {
+    background-color: #E0F2FE; /* Azul bem claro para destacar as categorias agrupadas */
+    color: #0C4A6E;
+    text-align: center;
+}
+
+.tabela-produtos tfoot tr {
+    background-color: #F1F5F9;
+    color: #475569;
+    text-align: center;
+}
+
+/* Efeito suave ao passar o mouse nas linhas da tabela de produtos */
+.tabela-produtos tbody tr:hover {
+    background-color: #F0F9FF;
+}
+
+/* ==========================================================================
+   6. FORMULÁRIO DE CADASTRO (SEÇÃO 4)
+   Organização em blocos com campos alinhados e botões contrastantes.
+   ========================================================================== */
+.grupo-campos {
+    border: 1px solid #BAE6FD;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #F8FAFC;
+}
+
+.grupo-campos legend {
+    font-weight: bold;
+    color: #1E3A8A;
+    padding: 0 10px;
+}
+
+.campo-form {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.campo-form label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #0F172A;
+}
+
+/* Inputs, selects e textareas padronizados */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #94A3B8;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #FFFFFF;
+}
+
+/* Destaque azul quando o usuário clica para digitar no campo */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #0284C7;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.2);
+}
+
+/* Alinhamento lado a lado para os campos marcados com .linha-dupla no HTML */
+.linha-dupla {
+    display: flex;
+    gap: 20px;
+}
+
+.linha-dupla .campo-form {
+    flex: 1; /* Faz os dois campos dividirem o espaço igualmente */
+}
+
+.grupo-opcoes {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.opcao-inline {
+    font-weight: normal !important;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+}
+
+/* Botões de ação do formulário */
+.acoes-formulario {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-enviar {
+    background-color: #1E3A8A; /* Azul forte para ação principal (confiança) */
+    color: #FFFFFF;
+}
+
+.btn-enviar:hover {
+    background-color: #0F172A; /* Escurece para preto azulado ao passar o mouse */
+}
+
+.btn-limpar {
+    background-color: #E2E8F0;
+    color: #0F172A;
+}
+
+.btn-limpar:hover {
+    background-color: #CBD5E1;
+}
+
+/* ==========================================================================
+   7. RESPONSIVIDADE BÁSICA (TELAS MENORES / CELULARES)
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* Empilha os campos duplos do formulário em telas pequenas */
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    /* Permite rolagem horizontal nas tabelas para não quebrar o layout no celular */
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    section {
+        padding: 20px 15px;
+    }
+
+    .acoes-formulario {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
