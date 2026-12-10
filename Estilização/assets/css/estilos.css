@@ -1,0 +1,360 @@
+/* ==========================================================================
+   ARENA PRO SPORTS - FOLHA DE ESTILOS EXTERNA
+   Conceito Visual: Leveza, Natureza e Confiança.
+   Paleta: Tons variados de azul (do azul-céu suave ao azul-marinho profundo)
+   combinados com preto para transmitir seriedade esportiva e credibilidade.
+   ========================================================================== */
+
+/* 1. RESET BÁSICO E CONFIGURAÇÕES GERAIS
+   Remove margens padrão dos navegadores e ativa o box-sizing: border-box
+   para que bordas e preenchimentos não quebrem o tamanho dos elementos. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    /* Fonte sem serifa limpa para garantir leitura rápida em telas */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    /* Fundo azul bem claro para transmitir leveza e frescor (natureza) */
+    background-color: #edf6fc;
+    color: #111827;
+    line-height: 1.6;
+}
+
+/* Remove as quebras de linha e linhas horizontais extras do HTML original
+   para que o controle de espaçamento seja feito 100% pelo CSS */
+body > br,
+main > br,
+main > hr,
+header hr,
+footer hr {
+    display: none;
+}
+
+/* 2. CABEÇALHO PRINCIPAL
+   Degradê em tons de azul e preto para gerar impacto visual e confiança logo no topo. */
+#cabecalho-principal {
+    background: linear-gradient(135deg, #000000 0%, #0a2e52 55%, #1971c2 100%);
+    color: #ffffff;
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 4px solid #339af0;
+}
+
+#cabecalho-principal h1 {
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+
+#cabecalho-principal p {
+    color: #d0ebff;
+    font-size: 1.05rem;
+}
+
+/* 3. ESTRUTURA PRINCIPAL E ESPAÇAMENTO ENTRE SEÇÕES
+   Centraliza o conteúdo na tela e cria cartões brancos bem espaçados
+   para organizar visualmente as informações sem cansar a vista. */
+#conteudo-principal {
+    width: 90%;
+    max-width: 1050px;
+    margin: 35px auto;
+}
+
+section {
+    background-color: #ffffff;
+    /* Espaçamento generoso entre seções para manter a página leve e respirável */
+    margin-bottom: 32px;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #cce3f5;
+    box-shadow: 0 4px 12px rgba(10, 46, 82, 0.06);
+}
+
+/* Títulos das seções com linha inferior azul para guiar o olhar do leitor */
+h2 {
+    color: #0a2e52;
+    font-size: 1.45rem;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #228be6;
+}
+
+h3 {
+    color: #1864ab;
+    font-size: 1.15rem;
+    margin: 24px 0 10px;
+}
+
+section > p {
+    color: #334155;
+    margin-bottom: 16px;
+}
+
+/* 4. LISTAS E GLOSSÁRIO TÉCNICO
+   Alinhamento e recuos claros para facilitar a leitura escaneável. */
+.lista-categorias,
+.lista-ranking {
+    padding-left: 26px;
+    margin-bottom: 15px;
+}
+
+.lista-categorias > li {
+    margin-bottom: 10px;
+    color: #000000;
+}
+
+.sublista-categorias {
+    padding-left: 22px;
+    margin-top: 5px;
+    color: #334155;
+}
+
+.lista-ranking li {
+    margin-bottom: 6px;
+    padding-left: 4px;
+}
+
+/* Glossário usando borda azul lateral para destacar as definições técnicas */
+.glossario-tecnico dt {
+    color: #0a2e52;
+    margin-top: 14px;
+    font-size: 1.02rem;
+}
+
+.glossario-tecnico dd {
+    margin: 4px 0 10px 14px;
+    padding-left: 12px;
+    border-left: 3px solid #74c0fc;
+    color: #334155;
+}
+
+/* 5. TABELAS DE PRODUTOS E SUPRIMENTOS
+   Sobrescreve os atributos antigos do HTML (bgcolor/border) para uniformizar
+   a identidade visual em azul e preto com leitura limpa. */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    background-image: none; /* Remove o padrão SVG do HTML para manter leveza */
+}
+
+caption {
+    text-align: left;
+    color: #0a2e52;
+    margin-bottom: 10px;
+    font-size: 0.98rem;
+}
+
+th, td {
+    border: 1px solid #b6d4ec;
+    padding: 12px 14px;
+}
+
+/* Cabeçalho das tabelas em preto e azul escuro para autoridade */
+.tabela-produtos thead tr,
+.tabela-suprimentos-pai > thead tr {
+    background-color: #0a2e52 !important;
+}
+
+.tabela-produtos th,
+.tabela-suprimentos-pai > thead th {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Alternância sutil de cor nas linhas para facilitar a leitura horizontal */
+.tabela-produtos tbody tr:nth-child(even) {
+    background-color: #f4faff;
+}
+
+/* Célula de categoria mesclada em azul claro suave */
+.celula-categoria {
+    background-color: #dbeeff !important;
+    color: #0a2e52;
+}
+
+/* Rodapé informativo da tabela */
+tfoot tr {
+    background-color: #e7f3fc !important;
+    color: #1e293b;
+}
+
+/* Tabela encadeada (interna de fornecedores) */
+.tabela-fornecedores-filha {
+    margin-top: 0;
+    font-size: 0.9rem;
+}
+
+.tabela-fornecedores-filha thead tr {
+    background-color: #1971c2 !important;
+}
+
+/* 6. FORMULÁRIO DE CADASTRO (CLUBE ARENA PRO)
+   Campos organizados com bordas suaves e foco interativo em azul. */
+.formulario-cadastro {
+    max-width: 720px;
+    margin: 20px auto 0;
+}
+
+.grupo-campos {
+    border: 1px solid #74c0fc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 22px;
+    background-color: #fafdff;
+}
+
+legend {
+    color: #0a2e52;
+    font-weight: bold;
+    padding: 0 10px;
+}
+
+.campo-form {
+    margin-bottom: 15px;
+}
+
+.campo-form > label {
+    display: block;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 6px;
+}
+
+/* Alinhamento lado a lado para pares de campos no desktop */
+.linha-dupla {
+    display: flex;
+    gap: 16px;
+}
+
+.linha-dupla .campo-form {
+    flex: 1;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #93c5fd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #ffffff;
+    color: #111827;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+/* Destaque azul ao clicar ou digitar no campo */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1971c2;
+    box-shadow: 0 0 0 3px rgba(25, 113, 194, 0.2);
+}
+
+.opcao-inline {
+    display: inline-block;
+    margin-right: 18px;
+    cursor: pointer;
+    color: #1e293b;
+}
+
+/* Botões de ação com contraste entre azul-marinho e preto */
+.acoes-formulario {
+    text-align: right;
+}
+
+button {
+    padding: 11px 22px;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: background-color 0.25s;
+}
+
+.btn-enviar {
+    background-color: #0a2e52;
+    color: #ffffff;
+}
+
+.btn-enviar:hover {
+    background-color: #000000;
+}
+
+.btn-limpar {
+    background-color: #d0ebff;
+    color: #0a2e52;
+}
+
+.btn-limpar:hover {
+    background-color: #a5d8ff;
+}
+
+/* 7. RODAPÉ DA PÁGINA
+   Fundo preto sólido para fechar o layout com sobriedade. */
+#rodape-principal {
+    background-color: #000000;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 24px 15px;
+    margin-top: 40px;
+    border-top: 3px solid #1971c2;
+}
+
+/* 8. RESPONSIVIDADE BÁSICA (TELAS MENORES / CELULARES E TABLETS)
+   Ajusta o layout das colunas do formulário, fontes e rolagem das tabelas
+   para evitar quebras horizontais em resoluções menores. */
+@media (max-width: 768px) {
+    #conteudo-principal {
+        width: 94%;
+    }
+
+    section {
+        padding: 20px 15px;
+    }
+
+    /* Permite rolar tabelas largas horizontalmente no celular sem quebrar a página */
+    .tabela-produtos,
+    .tabela-suprimentos-pai {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    /* Empilha os campos duplos do formulário em uma única coluna */
+    .linha-dupla {
+        flex-direction: column;
+        gap: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    #cabecalho-principal h1 {
+        font-size: 1.45rem;
+    }
+
+    .opcao-inline {
+        display: block;
+        margin-bottom: 8px;
+    }
+
+    .acoes-formulario {
+        text-align: center;
+    }
+
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
+}
